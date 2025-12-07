@@ -1,0 +1,15 @@
+{
+  "success": false,
+  "stages": {
+    "resource_finder": {
+      "success": false,
+      "completion_marker": null,
+      "outputs": {
+        "papers_dir": "/data/hypogenicai/workspaces/instruct-story-mix-ad41/papers"
+      },
+      "log_file": "/data/hypogenicai/workspaces/instruct-story-mix-ad41/logs/resource_finder_claude.log",
+      "elapsed_time": 685.1768944263458
+    }
+  },
+  "work_dir": "/data/hypogenicai/workspaces/instruct-story-mix-ad41"
+}

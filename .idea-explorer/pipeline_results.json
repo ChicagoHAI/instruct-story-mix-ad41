@@ -1,14 +1,16 @@
 {
-  "success": false,
+  "success": true,
   "stages": {
     "resource_finder": {
-      "success": false,
-      "completion_marker": null,
-      "outputs": {
-        "papers_dir": "/data/hypogenicai/workspaces/instruct-story-mix-ad41/papers"
-      },
-      "log_file": "/data/hypogenicai/workspaces/instruct-story-mix-ad41/logs/resource_finder_claude.log",
-      "elapsed_time": 685.1768944263458
+      "success": true,
+      "skipped": true
+    },
+    "experiment_runner": {
+      "success": true,
+      "return_code": 0,
+      "elapsed_time": 3.9631145000457764,
+      "log_file": "/data/hypogenicai/workspaces/instruct-story-mix-ad41/logs/execution_claude.log",
+      "transcript_file": "/data/hypogenicai/workspaces/instruct-story-mix-ad41/logs/execution_claude_transcript.jsonl"
     }
   },
   "work_dir": "/data/hypogenicai/workspaces/instruct-story-mix-ad41"

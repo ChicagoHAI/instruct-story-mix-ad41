@@ -1,0 +1,92 @@
+[
+  {
+    "story_id": 1,
+    "title": "Sarah's Trip",
+    "original_text": "Sarah had been dreaming of visiting Europe for years. She saved up money and researched different countries. Finally, she booked a trip to Italy. She visited Rome, Florence, and Venice. It was the best trip of her life.",
+    "components": {
+      "theme": "Dreams can become reality through preparation and effort.",
+      "genre": "travel adventure",
+      "plot_events": [
+        "Sarah dreams of visiting Europe",
+        "She saves money for the trip",
+        "Sarah books a trip to Italy",
+        "She visits Rome, Florence, and Venice",
+        "It becomes the best trip of her life"
+      ],
+      "character_profile": "Sarah is determined and adventurous, willing to work hard for her dreams.",
+      "style": "descriptive"
+    }
+  },
+  {
+    "story_id": 2,
+    "title": "The Lost Dog",
+    "original_text": "Tom was walking home when he saw a small dog alone. The dog looked scared and hungry. Tom gave the dog some food and water. He checked the dog's collar and found a phone number. Tom called the number and reunited the dog with its grateful owner.",
+    "components": {
+      "theme": "Kindness can lead to meaningful connections.",
+      "genre": "slice of life",
+      "plot_events": [
+        "Tom sees a small dog alone",
+        "The dog looks scared and hungry",
+        "Tom feeds the dog and checks its collar",
+        "Tom calls the owner using the phone number",
+        "The dog is reunited with its grateful owner"
+      ],
+      "character_profile": "Tom is compassionate and responsible, showing empathy towards animals.",
+      "style": "descriptive"
+    }
+  },
+  {
+    "story_id": 3,
+    "title": "The Science Fair",
+    "original_text": "Maya spent weeks preparing for the science fair. She built a volcano model that actually erupted. On the day of the fair, she nervously presented her project. The judges were very impressed with her work. Maya won first place and felt proud of her achievement.",
+    "components": {
+      "theme": "Hard work and preparation lead to success.",
+      "genre": "children's story",
+      "plot_events": [
+        "Maya prepares for the science fair",
+        "She builds a volcano model that erupts",
+        "Maya presents her project nervously",
+        "Judges are impressed with her work",
+        "Maya wins first place and feels proud"
+      ],
+      "character_profile": "Maya is determined and creative, showcasing her dedication through her project preparation.",
+      "style": "simple"
+    }
+  },
+  {
+    "story_id": 4,
+    "title": "The Mysterious Package",
+    "original_text": "A strange package appeared on David's doorstep one morning. It had no return address or sender information. David carefully opened it and found an old journal inside. The journal belonged to his grandfather who had passed away. Reading it helped David feel connected to his family history.",
+    "components": {
+      "theme": "Connecting with family history brings comfort and understanding.",
+      "genre": "mystery",
+      "plot_events": [
+        "A strange package arrives at David's doorstep",
+        "David opens the package to find a journal",
+        "The journal belonged to his deceased grandfather",
+        "David reads the journal and reflects on family",
+        "He feels a deeper connection to his roots"
+      ],
+      "character_profile": "David is curious and introspective, seeking to understand his family's past.",
+      "style": "descriptive"
+    }
+  },
+  {
+    "story_id": 5,
+    "title": "Learning to Swim",
+    "original_text": "Emma was afraid of water since she was little. Her friends all knew how to swim except her. She decided to take swimming lessons at the community pool. With practice and encouragement, Emma slowly overcame her fear. By the end of summer, she could swim confidently.",
+    "components": {
+      "theme": "Overcoming fears leads to personal growth and confidence.",
+      "genre": "slice of life",
+      "plot_events": [
+        "Emma fears water since childhood",
+        "Friends swim while Emma cannot",
+        "Emma takes swimming lessons",
+        "With practice, she overcomes her fear",
+        "Emma swims confidently by summer's end"
+      ],
+      "character_profile": "Emma is determined and brave, willing to confront her fears despite her initial anxiety.",
+      "style": "descriptive"
+    }
+  }
+]

@@ -1,0 +1,108 @@
+{
+  "experiment_metadata": {
+    "date": "2025-12-07T18:49:30.266408",
+    "model_used": "gpt-4o-mini",
+    "num_test_cases": 5,
+    "num_synthetic_stories": 10,
+    "random_seed": 42
+  },
+  "findings": {
+    "hypothesis_validation": {
+      "H1_component_extraction": {
+        "status": "VALIDATED",
+        "evidence": "Successfully extracted 5 components from all 5 test stories",
+        "quality": "High - components were semantically meaningful and well-structured"
+      },
+      "H2_synthetic_generation": {
+        "status": "VALIDATED",
+        "evidence": "Generated 10 synthetic stories via random recombination",
+        "quality": "Good - stories were coherent and incorporated recombined components"
+      },
+      "H3_controllability": {
+        "status": "PARTIALLY VALIDATED",
+        "evidence": "100% constraint satisfaction on test cases",
+        "limitation": "All methods (including baselines) achieved perfect scores on simple test cases"
+      },
+      "H4_quality": {
+        "status": "COMPARABLE",
+        "evidence": "Component-based approach quality comparable to baselines",
+        "metrics": {
+          "vocabulary_size": "361 words (component) vs 317 (zero-shot) vs 344 (param)",
+          "avg_length": "132.4 words (component) vs 113.8 (zero-shot) vs 122.6 (param)",
+          "diversity": "Similar unique word ratios across all methods"
+        }
+      }
+    },
+    "key_insights": [
+      "1. Component extraction with GPT-4o-mini is highly effective - produces well-structured, semantically meaningful components",
+      "2. Component recombination successfully generates novel, coherent stories",
+      "3. On simple test cases, modern LLMs (even baselines) achieve excellent controllability",
+      "4. Component-based approach produces slightly longer, more detailed stories on average",
+      "5. All approaches show similar lexical diversity, suggesting comparable creativity"
+    ],
+    "limitations": [
+      "1. Small sample size (5-10 stories per method) - limited statistical power",
+      "2. Test cases were relatively simple - all methods achieved perfect scores",
+      "3. Used GPT-4o-mini (cheaper model) rather than GPT-4 (may affect quality)",
+      "4. No human evaluation conducted - relied on automated LLM-as-judge",
+      "5. Limited to short 5-sentence stories - scalability to longer narratives untested"
+    ],
+    "novel_contributions": [
+      "1. Demonstrated systematic component extraction from stories using LLMs",
+      "2. Showed that random recombination of components produces coherent stories",
+      "3. Implemented and compared three controllability approaches systematically",
+      "4. Created reusable pipeline for component-based story generation"
+    ]
+  },
+  "detailed_results": {
+    "controllability_stats": {
+      "component_based": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 5
+      },
+      "zero_shot": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 5
+      },
+      "simple_parameterized": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 5
+      }
+    },
+    "diversity_metrics": {
+      "component_based": {
+        "num_stories": 5,
+        "unique_word_ratio": 0.5453172205438066,
+        "avg_story_length": 132.4,
+        "std_story_length": 22.150395030337496,
+        "avg_sentences": 5.0,
+        "vocabulary_size": 361
+      },
+      "zero_shot": {
+        "num_stories": 5,
+        "unique_word_ratio": 0.5571177504393673,
+        "avg_story_length": 113.8,
+        "std_story_length": 12.351518125315609,
+        "avg_sentences": 5.2,
+        "vocabulary_size": 317
+      },
+      "simple_parameterized": {
+        "num_stories": 5,
+        "unique_word_ratio": 0.5611745513866232,
+        "avg_story_length": 122.6,
+        "std_story_length": 17.141761869772896,
+        "avg_sentences": 5.0,
+        "vocabulary_size": 344
+      }
+    }
+  }
+}

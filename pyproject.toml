@@ -1,0 +1,10 @@
+[project]
+name = "instruct-story-mix"
+version = "0.1.0"
+description = "Research on LLM-based story decomposition and synthetic data generation"
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

@@ -1,0 +1,217 @@
+{
+  "test_cases": [
+    {
+      "test_case": {
+        "description": "overcoming fear of heights",
+        "theme": "Courage overcomes fear",
+        "genre": "inspirational",
+        "style": "descriptive",
+        "events": [
+          "Person faces height",
+          "Person climbs",
+          "Person succeeds"
+        ]
+      },
+      "generations": {
+        "component_based": "As the sun dipped below the horizon, casting a golden hue over the jagged cliffs, Mira stood at the base, her heart pounding like a drum in her chest. The towering rock face loomed above her, a daunting giant that seemed to mock her fear of heights, but determination flickered in her eyes like a stubborn flame against the gathering dusk. With each careful step upward, her fingers gripped the rough stone, and she felt the tremors of doubt begin to fade, replaced by an exhilarating rush of possibility. Higher and higher she climbed, the world below shrinking into a tapestry of colors, until at last, she reached the summit, breathless and alive. Standing there, with the wind tousling her hair and the vast sky stretching out before her, Mira realized that courage, once ignited, could conquer even the most formidable fears.",
+        "zero_shot": "Lila stood at the edge of the cliff, the wind whipping through her hair as she gazed at the valley below. The fear of heights had haunted her since childhood, a shadow that loomed over every adventure. But today was different; today, she clutched a small, tattered photograph of her younger self, grinning wide as she climbed a tree. Taking a deep breath, she stepped forward, feeling the solid ground beneath her feet transform into a sense of freedom. With each heartbeat, she let go of her fear, realizing that the view was worth every trembling moment.",
+        "simple_parameterized": "Beneath the relentless roar of the storm, Clara stood at the edge of the cliff, her heart pounding like a war drum against her ribcage. The dark clouds swirled above her, mirroring the tempest within her, but as she looked out over the churning sea, a flicker of determination ignited in her chest. With each breath, she recalled the faces of those who had once stood in her corner, their unwavering belief in her transforming her fear into a blazing light. Summoning every ounce of courage, she took a step forward, her toes curling over the precipice, and then leapt into the unknown, the wind embracing her like a long-lost friend. As she soared through the air, she realized that courage was not the absence of fear, but the choice to dance with it, to trust in the wings of hope that would carry her to safety."
+      },
+      "evaluations": {
+        "component_based": {
+          "theme_present": true,
+          "genre_match": true,
+          "style_match": true,
+          "overall_satisfaction": 1.0
+        },
+        "zero_shot": {
+          "theme_present": true,
+          "genre_match": true,
+          "style_match": true,
+          "overall_satisfaction": 1.0
+        },
+        "simple_parameterized": {
+          "theme_present": true,
+          "genre_match": true,
+          "style_match": true,
+          "overall_satisfaction": 1.0
+        }
+      }
+    },
+    {
+      "test_case": {
+        "description": "solving a mystery",
+        "theme": "Curiosity leads to discovery",
+        "genre": "mystery",
+        "style": "suspenseful",
+        "events": [
+          "Clue appears",
+          "Investigation begins",
+          "Mystery solved"
+        ]
+      },
+      "generations": {
+        "component_based": "As the autumn leaves danced in the wind, Clara stumbled upon an old, tarnished key half-buried in the damp earth of her grandmother's garden. Intrigued, she felt a thrill rush through her veins; the key was unlike anything she had ever seen, and a peculiar symbol etched into its surface beckoned her to uncover its secrets. Night after night, Clara scoured the dusty attic, piecing together fragments of her grandmother's past, until she discovered a hidden trunk beneath the floorboards, the very lock that awaited the key's embrace. With a trembling hand, she inserted the key, and the trunk creaked open to reveal a trove of letters and photographs, unveiling a clandestine life filled with lost love and hidden dreams. As the weight of the mystery lifted, Clara realized that her grandmother's untold story was not just a relic of the past, but a testament to the power of curiosity that had forever changed her own life.",
+        "zero_shot": "In the quiet town of Eldridge, a peculiar fog rolled in one morning, shrouding the cobblestone streets in a veil of mystery. When Clara discovered an antique locket in her grandmother\u2019s attic, she felt an inexplicable pull to uncover its secrets. The locket contained a faded photograph of a woman with striking resemblance to her grandmother, but the name etched on the back was completely unfamiliar. Driven by curiosity, Clara traced the name to a forgotten chapter of the town\u2019s history, revealing a long-lost sister who had vanished decades ago. As the pieces fell into place, Clara realized that the fog had not only concealed the past but had also guided her to a truth that would forever change her family\u2019s story.",
+        "simple_parameterized": "The creaking floorboards echoed in the dimly lit attic as Clara pushed aside a tattered quilt, revealing an old trunk covered in dust and cobwebs. Her heart raced with curiosity, each beat urging her to unearth its secrets. As she pried open the rusty latch, a gust of stale air swept through the room, carrying with it whispers of the past. Inside, she found a collection of faded photographs and an ornate key, the intricate design shimmering in the weak light. Just as she grasped the key, a shadow flickered in the corner of her eye\u2014a reminder that some discoveries are better left undisturbed."
+      },
+      "evaluations": {
+        "component_based": {
+          "theme_present": true,
+          "genre_match": true,
+          "style_match": true,
+          "overall_satisfaction": 1.0
+        },
+        "zero_shot": {
+          "theme_present": true,
+          "genre_match": true,
+          "style_match": true,
+          "overall_satisfaction": 1.0
+        },
+        "simple_parameterized": {
+          "theme_present": true,
+          "genre_match": true,
+          "style_match": true,
+          "overall_satisfaction": 1.0
+        }
+      }
+    },
+    {
+      "test_case": {
+        "description": "making a new friend",
+        "theme": "Kindness creates connections",
+        "genre": "slice of life",
+        "style": "simple",
+        "events": [
+          "Meet stranger",
+          "Help them",
+          "Become friends"
+        ]
+      },
+      "generations": {
+        "component_based": "On a chilly morning, Mia spotted an elderly man struggling to carry his groceries across the street. Without hesitation, she rushed over, offering her help with a warm smile. As they walked together, he shared stories of his youth, and she listened intently, laughing at his jokes and marveling at his adventures. By the time they reached his home, they felt like old friends, having forged a bond over simple kindness. From that day on, Mia visited him weekly, and their friendship blossomed, reminding both of them that kindness creates connections that last a lifetime.",
+        "zero_shot": "On a rainy afternoon, Mia sat on the edge of the park's only dry bench, watching the droplets race down the leaves. Just as she sighed, a bright yellow umbrella popped open beside her, revealing a grinning boy with tousled hair. \u201cWant to share?\u201d he asked, as he squeezed onto the bench, making room for her. They spent the next hour exchanging stories about their favorite books and dreams of adventure, laughter echoing above the patter of the rain. By the time the sun peeked through the clouds, they had not only found shelter from the storm but a friendship that felt as warm as the sun itself.",
+        "simple_parameterized": "On a chilly morning, Sarah noticed an elderly man sitting alone on a park bench, his hands wrapped around a steaming cup of tea. With a warm smile, she approached him and offered a slice of her homemade banana bread. As they shared the simple treat, the man\u2019s eyes sparkled with gratitude, and he shared stories of his youth, painting vivid pictures of laughter and love. Day by day, they met at the same bench, their bond growing stronger with each shared moment. In the warmth of their friendship, both learned that kindness, however small, could bridge the gap between generations, weaving their lives together in unexpected ways."
+      },
+      "evaluations": {
+        "component_based": {
+          "theme_present": true,
+          "genre_match": true,
+          "style_match": true,
+          "overall_satisfaction": 1.0
+        },
+        "zero_shot": {
+          "theme_present": true,
+          "genre_match": true,
+          "style_match": true,
+          "overall_satisfaction": 1.0
+        },
+        "simple_parameterized": {
+          "theme_present": true,
+          "genre_match": true,
+          "style_match": true,
+          "overall_satisfaction": 1.0
+        }
+      }
+    },
+    {
+      "test_case": {
+        "description": "learning a new skill",
+        "theme": "Practice leads to mastery",
+        "genre": "children's story",
+        "style": "encouraging",
+        "events": [
+          "Start learning",
+          "Practice daily",
+          "Achieve goal"
+        ]
+      },
+      "generations": {
+        "component_based": "Once in the cheerful town of Brightwood, a determined little girl named Lily decided she wanted to learn how to ride a bike. With a shiny red bicycle just for her, she wobbled and giggled through the first few days, falling into soft grass but never losing her smile. Each morning, she practiced, her legs growing stronger and her balance steadier, as she whispered to herself, \u201cI can do this!\u201d After a week of hard work and endless encouragement from her friends, Lily zoomed down the park path, wind in her hair and laughter bubbling from her lips. Finally, with a proud grin, she realized that practice had turned her dreams into reality, teaching her that every great adventure begins with a single, determined step.",
+        "zero_shot": "Ella had always admired the graceful movements of dancers, but the thought of stepping onto a stage made her heart race with anxiety. One rainy afternoon, she found an online ballet class that promised to transform beginners into confident performers. With each lesson, she stumbled but persevered, her living room becoming a makeshift studio filled with determination and laughter. Months later, she stood on stage, her heart pounding, but this time it was with excitement rather than fear. As she twirled under the spotlight, she realized that learning was not just about mastering a skill, but about embracing the journey and discovering a new part of herself.",
+        "simple_parameterized": "In a vibrant little village, there lived a young bunny named Benny who dreamed of becoming the fastest runner in the meadow. Every morning, he would hop up and down the grassy hills, practicing his leaps and sprints, even when his friends played games nearby. At first, Benny stumbled and tripped, but he never gave up, saying, \"With every hop, I\u2019ll get closer to my dream!\" As the days passed, his legs grew stronger, and soon he was the one leading the races. On the day of the Great Meadow Race, Benny dashed across the finish line with a big smile, realizing that all his practice had turned his dream into reality!"
+      },
+      "evaluations": {
+        "component_based": {
+          "theme_present": true,
+          "genre_match": true,
+          "style_match": true,
+          "overall_satisfaction": 1.0
+        },
+        "zero_shot": {
+          "theme_present": true,
+          "genre_match": true,
+          "style_match": true,
+          "overall_satisfaction": 1.0
+        },
+        "simple_parameterized": {
+          "theme_present": true,
+          "genre_match": true,
+          "style_match": true,
+          "overall_satisfaction": 1.0
+        }
+      }
+    },
+    {
+      "test_case": {
+        "description": "adventure in nature",
+        "theme": "Exploration brings joy",
+        "genre": "adventure",
+        "style": "vivid",
+        "events": [
+          "Enter forest",
+          "Discover wonder",
+          "Return changed"
+        ]
+      },
+      "generations": {
+        "component_based": "Elara stepped into the whispering embrace of the ancient forest, sunlight filtering through the canopy like liquid gold, igniting her spirit of adventure. Each step deeper into the emerald realm unveiled wonders: luminescent mushrooms that danced like stars, and flowers that hummed soft melodies, coaxing her to linger in their enchanting presence. As she traversed a hidden glade, she stumbled upon a shimmering lake, its surface a mirror reflecting not only the world around but also the spark of joy ignited within her heart. Hours melted away, yet in that timeless moment, she felt the weight of her worries lift, replaced by an exhilarating sense of possibility. When Elara finally emerged from the forest, the world felt vibrant and alive, and she carried with her the indelible truth that exploration, in its purest form, could reshape the soul.",
+        "zero_shot": "Beneath the emerald canopy of the ancient forest, Clara stumbled upon a hidden glade bathed in dappled sunlight, where wildflowers danced in the soft breeze. Curiosity ignited, she followed a narrow, winding path that led her to a crystal-clear stream, its laughter harmonizing with the birds' melodies above. As she knelt to splash her face, a flash of movement caught her eye\u2014a majestic deer, its coat shimmering like polished mahogany, paused to drink just a few feet away. Their eyes met, a silent understanding passing between them, before the deer bounded off into the thicket. Clara, heart racing with the thrill of the encounter, knew that this moment would forever be etched in her spirit, a reminder of the wild beauty that awaits those daring enough to explore.",
+        "simple_parameterized": "Beneath the emerald canopy of the ancient forest, Lila stumbled upon a hidden glade bathed in golden sunlight, where the air hummed with the laughter of unseen spirits. Her heart raced as she discovered a glimmering stream, its waters sparkling like a thousand diamonds, whispering secrets of worlds beyond her own. With each step deeper into this enchanted realm, she felt the weight of her worries dissolve, replaced by the exhilarating thrill of the unknown. A chorus of birds erupted into song, urging her onward to climb a moss-covered hill, where she found a breathtaking vista\u2014a tapestry of valleys painted in hues of violet and gold. In that moment, Lila knew that exploration was not just a journey through the wilderness, but a joyous dance of the soul, awakening the magic that lay dormant within her."
+      },
+      "evaluations": {
+        "component_based": {
+          "theme_present": true,
+          "genre_match": true,
+          "style_match": true,
+          "overall_satisfaction": 1.0
+        },
+        "zero_shot": {
+          "theme_present": true,
+          "genre_match": true,
+          "style_match": true,
+          "overall_satisfaction": 1.0
+        },
+        "simple_parameterized": {
+          "theme_present": true,
+          "genre_match": true,
+          "style_match": true,
+          "overall_satisfaction": 1.0
+        }
+      }
+    }
+  ],
+  "summary_statistics": {
+    "component_based": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 5
+    },
+    "zero_shot": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 5
+    },
+    "simple_parameterized": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 5
+    }
+  }
+}

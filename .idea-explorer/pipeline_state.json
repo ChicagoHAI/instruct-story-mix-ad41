@@ -4,7 +4,7 @@
     "resource_finder": {
       "status": "completed",
       "started_at": "2025-12-07T02:19:54.695183",
-      "completed_at": "2025-12-07T17:42:13.684133",
+      "completed_at": "2025-12-07T18:38:25.409718",
       "success": true,
       "outputs": {
         "skipped": true
@@ -12,13 +12,13 @@
     },
     "experiment_runner": {
       "status": "completed",
-      "started_at": "2025-12-07T17:42:13.684516",
-      "completed_at": "2025-12-07T17:42:17.659847",
+      "started_at": "2025-12-07T18:38:25.409993",
+      "completed_at": "2025-12-07T18:55:02.615482",
       "success": true,
       "outputs": {
         "success": true,
         "return_code": 0,
-        "elapsed_time": 3.9631145000457764,
+        "elapsed_time": 997.1921799182892,
         "log_file": "/data/hypogenicai/workspaces/instruct-story-mix-ad41/logs/execution_claude.log",
         "transcript_file": "/data/hypogenicai/workspaces/instruct-story-mix-ad41/logs/execution_claude_transcript.jsonl"
       }
@@ -26,5 +26,5 @@
   },
   "current_stage": null,
   "completed": true,
-  "completed_at": "2025-12-07T17:42:17.660445"
+  "completed_at": "2025-12-07T18:55:02.616054"
 }

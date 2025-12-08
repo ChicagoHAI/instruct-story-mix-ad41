@@ -8,7 +8,7 @@
     "experiment_runner": {
       "success": true,
       "return_code": 0,
-      "elapsed_time": 3.9631145000457764,
+      "elapsed_time": 997.1921799182892,
       "log_file": "/data/hypogenicai/workspaces/instruct-story-mix-ad41/logs/execution_claude.log",
       "transcript_file": "/data/hypogenicai/workspaces/instruct-story-mix-ad41/logs/execution_claude_transcript.jsonl"
     }
